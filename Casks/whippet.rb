@@ -5,7 +5,7 @@ cask "whippet" do
   url "https://github.com/Zawalid/Whippet/releases/download/v#{version}/Whippet-#{version}.dmg"
   name "Whippet"
   desc "File launcher that finds, previews and acts on files from any app"
-  homepage "https://whippet.zawalid.com"
+  homepage "https://whippet.zawalid.com/"
 
   depends_on arch: :arm64
   depends_on macos: :tahoe
