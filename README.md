@@ -1,6 +1,6 @@
 # homebrew-whippet
 
-Homebrew tap for [Whippet](https://github.com/Zawalid/Whippet), a file launcher for the Mac.
+Homebrew tap for [Whippet](https://whippet.zawalid.com), a file launcher for the Mac.
 
 Homebrew asks you to trust a tap that is not its own before it installs from it:
 
